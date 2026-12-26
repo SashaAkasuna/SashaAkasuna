@@ -1,4 +1,4 @@
-<img align="right" src="./assets/motion.svg" width="220" alt="Animated monochrome signal" />
+<img align="right" src="./assets/motion.svg" width="280" alt="Animated monochrome signal" />
 
 **Personal projects & experiments**
 

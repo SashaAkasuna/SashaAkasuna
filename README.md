@@ -1,5 +1,9 @@
-<p align="center">
-  <img src="./assets/motion.svg" width="360" alt="Soft monochrome waveform" />
-  <br />
-  <sub>work in progress.</sub>
-</p>
+<img align="right" src="./assets/motion.svg" width="220" alt="Animated monochrome signal" />
+
+**Personal projects & experiments**
+
+Software · Automation · Digital privacy
+
+`Java` · `Python` · `C#` · `JavaScript`
+
+<sub>work in progress.</sub>

@@ -1,4 +1,4 @@
-<img align="right" src="./assets/browser-glitch-v3.svg" width="280" alt="Animated Akasuna symbol" />
+<img align="right" src="./assets/browser-glitch-v3.svg" width="32%" alt="Animated Akasuna symbol" />
 
 **Personal projects & experiments**
 

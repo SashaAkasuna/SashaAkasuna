@@ -1,4 +1,4 @@
-<img align="right" src="./assets/motion.svg" width="280" alt="Animated monochrome signal" />
+<img align="right" src="https://raw.githubusercontent.com/SashaAkasuna/SashaAkasuna/7842d74be120970089cba1d078e19c5deee0451a/assets/motion.svg" width="280" alt="Subtle animated digital glitch" />
 
 **Personal projects & experiments**
 

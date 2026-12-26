@@ -1,16 +1,13 @@
-## Hi there 👋
+<img align="right" src="./assets/eclipse.svg" alt="Monochrome eclipse" width="240" />
 
-<!--
-**SashaAkasuna/SashaAkasuna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Hello, I'm Sasha.**
 
-Here are some ideas to get you started:
+I enjoy exploring technology, design and digital privacy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Personal projects, experiments, and ideas in development.
+
+<br />
+
+`Technology` · `Design` · `Privacy`
+
+<br clear="all" />

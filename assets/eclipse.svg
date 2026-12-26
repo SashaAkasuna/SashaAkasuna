@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="240" viewBox="0 0 320 240">
+<title>Eclipse — monochrome illustration</title>
+<defs>
+ <radialGradient id="space" cx=".5" cy=".45" r=".73"><stop stop-color="#26292e"/><stop offset=".62" stop-color="#141619"/><stop offset="1" stop-color="#0b0c0e"/></radialGradient>
+ <radialGradient id="halo"><stop offset=".52" stop-color="#ddd" stop-opacity="0"/><stop offset=".72" stop-color="#bfc3c7" stop-opacity=".5"/><stop offset=".80" stop-color="#eee" stop-opacity=".72"/><stop offset="1" stop-color="#aaa" stop-opacity="0"/></radialGradient>
+ <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".45" stop-color="#777"/><stop offset="1" stop-color="#111"/></linearGradient>
+ <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".34" fill="#bfc5ca" opacity=".25"/><circle cx="5" cy="4" r=".25" fill="#fff" opacity=".18"/></pattern>
+ <clipPath id="frame"><rect width="320" height="240" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="320" height="240" fill="url(#space)"/>
+<rect width="320" height="240" fill="url(#grain)"/>
+<path d="M15 29V15h14 M291 15h14v14 M305 211v14h-14 M29 225H15v-14" stroke="#777c82" stroke-width=".8" opacity=".65" fill="none"/>
+<g fill="#d3d5d7" opacity=".75"><circle cx="51" cy="57" r=".9"/><circle cx="271" cy="48" r=".8"/><circle cx="235" cy="183" r="1.1"/><circle cx="73" cy="190" r=".65"/><circle cx="258" cy="114" r=".6"/><circle cx="107" cy="34" r=".8"/><circle cx="39" cy="139" r=".65"/><circle cx="201" cy="203" r=".7"/></g>
+<circle cx="160" cy="112" r="93" fill="url(#halo)" opacity=".85"/>
+<circle cx="160" cy="112" r="72" fill="none" stroke="#c5c8cb" stroke-width=".5" stroke-dasharray="1 4" opacity=".45"/>
+<circle cx="160" cy="112" r="59" fill="#101215" stroke="url(#rim)" stroke-width="1.3"/>
+<path d="M160 53a59 59 0 0 0 0 118c-25-9-40-32-40-59s15-50 40-59Z" fill="#b7babd" opacity=".14"/>
+<path d="M160 53a59 59 0 0 0 0 118" stroke="#e3e4e5" stroke-width="2" fill="none" opacity=".8"/>
+<ellipse cx="160" cy="112" rx="115" ry="31" transform="rotate(-27 160 112)" stroke="#bfc3c7" stroke-width=".75" fill="none" opacity=".42"/>
+<path d="M55 152C96 159 195 108 257 62" stroke="#e2e5e7" stroke-width=".9" fill="none" opacity=".65"/>
+<g fill="#dce0e3"><rect x="85" y="107" width="52" height=".8" opacity=".65"/><rect x="147" y="110" width="86" height="1.3" opacity=".5"/><rect x="114" y="115" width="26" height=".7" opacity=".6"/><rect x="196" y="116" width="53" height=".7" opacity=".35"/></g>
+<path d="M145 201h30 M160 196v10" stroke="#959ba0" stroke-width=".65" opacity=".75"/>
+</g>
+</svg>

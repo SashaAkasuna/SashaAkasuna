@@ -1,13 +1,5 @@
-<img align="right" src="./assets/eclipse.svg" alt="Monochrome eclipse" width="240" />
-
-**Hello, I'm Sasha.**
-
-I enjoy exploring technology, design and digital privacy.
-
-Personal projects, experiments, and ideas in development.
-
-<br />
-
-`Technology` · `Design` · `Privacy`
-
-<br clear="all" />
+<p align="center">
+  <img src="./assets/motion.svg" width="360" alt="Soft monochrome waveform" />
+  <br />
+  <sub>work in progress.</sub>
+</p>

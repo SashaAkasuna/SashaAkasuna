@@ -1,38 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="360" height="170" viewBox="0 0 360 170" role="img" aria-label="Monochrome winged angel with subtle animated glitch">
- <title>Fallen signal — angel</title>
- <defs>
-   <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#d3d4d8"/><stop offset=".6" stop-color="#9b9da3"/><stop offset="1" stop-color="#42454c"/></linearGradient>
-   <linearGradient id="robe" x1="0" y1="0" x2=".7" y2="1"><stop stop-color="#c3c5ca"/><stop offset=".55" stop-color="#868991"/><stop offset="1" stop-color="#34373f"/></linearGradient>
-   <clipPath id="slice1"><rect x="60" y="62" width="240" height="5"/></clipPath>
-   <clipPath id="slice2"><rect x="63" y="88" width="234" height="4"/></clipPath>
-   <path id="wing" d="M167 82 C153 58 126 58 107 42 C98 34 91 22 86 17 C87 47 97 72 119 86 C100 82 85 71 74 63 C85 91 102 104 129 110 C114 111 105 108 91 102 C109 126 132 132 153 121 C142 135 127 141 121 142 C146 147 160 130 174 108 L176 94Z"/>
-   <g id="feathers" fill="none" stroke="#383c44" stroke-width="1.15" stroke-linecap="round" opacity=".7">
-     <path d="M91 30Q112 70 154 85M95 49Q120 82 156 91M102 66Q126 94 155 98M84 77Q119 111 157 104M103 94Q132 118 157 110M104 113Q134 131 158 116M130 133Q149 125 162 113"/>
-     <path d="M108 46Q109 65 123 77M122 57Q122 77 135 86M137 68Q137 85 148 94M111 102Q122 111 130 110M143 96Q147 109 160 108"/>
-   </g>
-   <g id="angel">
-     <use href="#wing" fill="url(#silver)" />
-     <use href="#feathers" />
-     <use href="#wing" transform="translate(360 0) scale(-1 1)" fill="url(#silver)" />
-     <use href="#feathers" transform="translate(360 0) scale(-1 1)" />
-     <ellipse cx="180" cy="23" rx="20" ry="5" fill="none" stroke="#d9dadd" stroke-width="1.5" opacity=".84" transform="rotate(-7 180 23)"/>
-     <path d="M170 40Q181 32 189 41Q197 50 191 59L188 69 190 75Q201 80 207 94L206 113 218 153Q192 149 180 160Q164 152 144 153L155 113 154 94Q158 80 172 75L174 69 169 63Q162 51 170 40Z" fill="url(#robe)"/>
-     <path d="M169 47Q173 40 180 39Q192 43 192 54L189 58 191 62 187 63 187 68Q184 73 178 70L172 65" fill="#9da0a6"/>
-     <path d="M167 48Q163 42 170 37Q176 30 186 36Q195 40 195 48Q185 44 182 39Q177 49 167 49Z" fill="#d8d9dc"/>
-     <path d="M177 79Q181 87 184 79M160 87Q164 106 177 116M200 88Q196 108 183 116M183 114Q174 139 172 154M192 114Q201 141 208 151M170 111Q161 136 155 150" fill="none" stroke="#4a4d54" stroke-width="1.8" stroke-linecap="round" opacity=".78"/>
-     <path d="M166 91Q171 103 180 109Q190 101 195 91" fill="none" stroke="#ccced1" opacity=".58" stroke-width="1.35"/>
-     <path d="M178 54h4M186 54h3" stroke="#393b40" stroke-width="1.05" stroke-linecap="round"/>
-   </g>
- </defs>
- <style>
-   .glitch-a{animation:shift-a 6.8s linear infinite}
-   .glitch-b{animation:shift-b 6.8s linear infinite}
-   @keyframes shift-a{0%,68%,83%,100%{transform:translateX(0);opacity:0}70%{transform:translateX(-7px);opacity:.7}74%{transform:translateX(4px);opacity:.5}78%{transform:translateX(-3px);opacity:.35}}
-   @keyframes shift-b{0%,71%,85%,100%{transform:translateX(0);opacity:0}74%{transform:translateX(6px);opacity:.55}81%{transform:translateX(-4px);opacity:.4}}
-   @media(prefers-reduced-motion:reduce){.glitch-a,.glitch-b{animation:none;opacity:0}}
- </style>
- <use href="#angel"/>
- <g class="glitch-a" opacity="0"><use href="#angel" clip-path="url(#slice1)"/><path d="M72 64h55m9-1h46m23 1h67" stroke="#d8dade" stroke-width="1" opacity=".42"/></g>
- <g class="glitch-b" opacity="0"><use href="#angel" clip-path="url(#slice2)"/><path d="M91 89h40m47 0h38m14 0h48" stroke="#bec0c7" stroke-width=".7" opacity=".42"/></g>
- <path d="M157 56h-15m45 0h18m-38 2h25" fill="none" stroke="#bfc1c5" stroke-width=".7" opacity=".42"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="138" viewBox="0 0 360 138"><title>Subtle horizontal digital glitch</title><style>
+.slice{transform-box:fill-box;transform-origin:center}
+.g0{animation:glitch-one 4.4s ease-in-out infinite}
+.g1{animation:glitch-two 4.4s ease-in-out infinite}
+.g2{animation:glitch-three 4.4s ease-in-out infinite}
+.g3{animation:glitch-four 4.4s ease-in-out infinite}
+@keyframes glitch-one{0%,66%,86%,100%{transform:translateX(0)}71%{transform:translateX(14px)}77%{transform:translateX(-8px)}}
+@keyframes glitch-two{0%,65%,86%,100%{transform:translateX(0)}73%{transform:translateX(-13px)}80%{transform:translateX(6px)}}
+@keyframes glitch-three{0%,64%,85%,100%{transform:translateX(0)}70%{transform:translateX(9px)}79%{transform:translateX(-10px)}}
+@keyframes glitch-four{0%,68%,87%,100%{transform:translateX(0)}76%{transform:translateX(-7px)}}
+@media(prefers-reduced-motion:reduce){.slice{animation:none}}
+</style><rect class="slice g0" x="68" y="86" width="37" height="1.2" rx=".35" fill="#b9bcc4" opacity="0.42"/><rect class="slice g1" x="125" y="86" width="52" height="2" rx=".35" fill="#b9bcc4" opacity="0.7"/><rect class="slice g2" x="204" y="86" width="28" height="1" rx=".35" fill="#b9bcc4" opacity="0.4"/><rect class="slice g3" x="235" y="86" width="44" height="1.8" rx=".35" fill="#b9bcc4" opacity="0.35"/><rect class="slice g0" x="43" y="92" width="52" height="1.4" rx=".35" fill="#b9bcc4" opacity="0.3"/><rect class="slice g1" x="107" y="92" width="94" height="2.2" rx=".35" fill="#b9bcc4" opacity="0.66"/><rect class="slice g2" x="215" y="92" width="51" height="1.8" rx=".35" fill="#b9bcc4" opacity="0.8"/><rect class="slice g3" x="281" y="92" width="47" height="1" rx=".35" fill="#b9bcc4" opacity="0.35"/><rect class="slice g0" x="28" y="98" width="32" height="1.3" rx=".35" fill="#b9bcc4" opacity="0.28"/><rect class="slice g1" x="67" y="98" width="65" height="2.6" rx=".35" fill="#b9bcc4" opacity="0.67"/><rect class="slice g2" x="143" y="98" width="109" height="3.1" rx=".35" fill="#b9bcc4" opacity="0.86"/><rect class="slice g3" x="264" y="98" width="64" height="1.7" rx=".35" fill="#b9bcc4" opacity="0.45"/><rect class="slice g0" x="52" y="104" width="48" height="1.1" rx=".35" fill="#b9bcc4" opacity="0.35"/><rect class="slice g1" x="114" y="104" width="45" height="2" rx=".35" fill="#b9bcc4" opacity="0.72"/><rect class="slice g2" x="171" y="104" width="71" height="2.2" rx=".35" fill="#b9bcc4" opacity="0.8"/><rect class="slice g3" x="259" y="104" width="36" height="1.25" rx=".35" fill="#b9bcc4" opacity="0.52"/><rect class="slice g0" x="81" y="110" width="50" height="1.35" rx=".35" fill="#b9bcc4" opacity="0.32"/><rect class="slice g1" x="145" y="110" width="26" height="1.2" rx=".35" fill="#b9bcc4" opacity="0.52"/><rect class="slice g2" x="182" y="110" width="60" height="2" rx=".35" fill="#b9bcc4" opacity="0.6"/><rect class="slice g3" x="256" y="110" width="30" height="1" rx=".35" fill="#b9bcc4" opacity="0.28"/><path d="M12 99H23m315 0h10" stroke="#888b94" stroke-width=".7" opacity=".3" stroke-linecap="round"/></svg>
